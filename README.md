@@ -3,7 +3,7 @@
 
 <div align="center">
 
-![CinePredict Banner](assets/cinepredict-banner.png)
+
 
 ### 🍿 Predict the Audience. Discover the Movie Experience.
 
