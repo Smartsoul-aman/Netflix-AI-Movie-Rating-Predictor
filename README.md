@@ -1,5 +1,5 @@
 
-# 🎬 CinePredict — AI Movie Audience Rating Predictor
+#  🎬 CinePredict — AI Movie Audience Rating Predictor
 
 <div align="center">
 
